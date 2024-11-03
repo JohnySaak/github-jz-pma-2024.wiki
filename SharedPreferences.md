@@ -1,8 +1,11 @@
-
+SharedPreferences
 
     Popis: Ukládání jednoduchých dat v klíč-hodnota párech, vhodné pro nastavení a konfigurace aplikace.
+
     Výhody: Snadné použití, rychlé.
+
     Nevýhody: Nevhodné pro velké množství dat nebo složité datové struktury.
+
     Ukázka kódu:
 
     kotlin
