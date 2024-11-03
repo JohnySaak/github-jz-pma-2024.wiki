@@ -1,14 +1,10 @@
 
+Popis: Relační databáze, vhodná pro strukturovaná data.
 
-    Popis: Relační databáze, vhodná pro strukturovaná data.
-
-    Výhody: Efektivní pro složitější dotazy a rozsáhlejší data.
-
-    Nevýhody: Vyžaduje psaní SQL dotazů, náročnější na správu.
-
-    Ukázka kódu:
-
-    kotlin
+Výhody: Efektivní pro složitější dotazy a rozsáhlejší data.
+Nevýhody: Vyžaduje psaní SQL dotazů, náročnější na správu.
+Ukázka kódu:
+kotlin
 ```
 val dbHelper = MyDatabaseHelper(context)
 val db = dbHelper.writableDatabase
