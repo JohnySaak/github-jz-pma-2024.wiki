@@ -9,10 +9,10 @@ SharedPreferences
     Ukázka kódu:
 
     kotlin
-
+...
 val sharedPref = context.getSharedPreferences("MyPrefs", Context.MODE_PRIVATE)
 val editor = sharedPref.edit()
 editor.putString("key", "value")
 editor.apply()
-
+...
 Příklady použití: Ukládání uživatelských nastavení nebo stavů.
