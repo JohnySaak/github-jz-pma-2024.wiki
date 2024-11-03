@@ -6,5 +6,4 @@ Seznam způsobů ukládání dat:
     Room Persistence Library
     Internal Storage
     External Storage
-    Content Providers
     Data Store (Preferences & Proto)
